@@ -154,7 +154,7 @@ MonoBehaviour:
   active: 1
   intensity:
     m_OverrideState: 1
-    m_Value: 0.769
+    m_Value: 0.873
   xMultiplier:
     m_OverrideState: 1
     m_Value: 0.757

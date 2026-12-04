@@ -6,6 +6,7 @@ TagManager:
   tags:
   - MovingPlatform
   - getCoin
+  - mapcamera
   layers:
   - Default
   - TransparentFX
